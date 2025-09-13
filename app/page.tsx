@@ -40,7 +40,7 @@ export default function Home() {
     <div className="min-h-screen bg-background text-foreground relative">
       <nav className="fixed left-8 top-1/2 -translate-y-1/2 z-10 hidden lg:block">
         <div className="flex flex-col gap-4">
-          {["intro", "work", "education", "connect"].map((section) => (
+          {["intro", "experience", "education", "connect"].map((section) => (
             <button
               key={section}
               onClick={() => document.getElementById(section)?.scrollIntoView({ behavior: "smooth" })}
@@ -126,13 +126,13 @@ export default function Home() {
         </header>
 
         <section
-          id="work"
+          id="experience"
           ref={(el) => { sectionsRef.current[1] = el }}
-          className="min-h-screen py-20 sm:py-32 opacity-0"
+          className="min-h-screen py-20 sm:py-32"
         >
           <div className="space-y-12 sm:space-y-16">
             <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
-              <h2 className="text-3xl sm:text-4xl font-light">Key Projects</h2>
+              <h2 className="text-3xl sm:text-4xl font-light">Experience</h2>
               <div className="text-sm text-muted-foreground font-mono">2020 — 2025</div>
             </div>
 
@@ -143,7 +143,7 @@ export default function Home() {
                   role: "Lead Business Analyst",
                   company: "SASA Engineering",
                   description:
-                    "Led strategic analysis for SASA's expansion into smart city infrastructure projects. Developed comprehensive business intelligence frameworks that identified ₹2.5M in new revenue opportunities and optimized project delivery processes, resulting in 35% improvement in operational efficiency for smart infrastructure solutions.",
+                    "Led strategic analysis for SASA&apos;s expansion into smart city infrastructure projects. Developed comprehensive business intelligence frameworks that identified ₹2.5M in new revenue opportunities and optimized project delivery processes, resulting in 35% improvement in operational efficiency for smart infrastructure solutions.",
                   tech: ["Strategic Planning", "Market Analysis", "Process Mapping"],
                 },
                 {
@@ -224,7 +224,7 @@ export default function Home() {
         <section
           id="education"
           ref={(el) => { sectionsRef.current[2] = el }}
-          className="min-h-screen py-20 sm:py-32 opacity-0"
+          className="min-h-screen py-20 sm:py-32"
         >
           <div className="space-y-12 sm:space-y-16">
             <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
@@ -297,15 +297,15 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="connect" ref={(el) => { sectionsRef.current[3] = el }} className="py-20 sm:py-32 opacity-0">
+        <section id="connect" ref={(el) => { sectionsRef.current[3] = el }} className="py-20 sm:py-32">
           <div className="grid lg:grid-cols-2 gap-12 sm:gap-16">
             <div className="space-y-6 sm:space-y-8">
-              <h2 className="text-3xl sm:text-4xl font-light">Let's Connect</h2>
+              <h2 className="text-3xl sm:text-4xl font-light">Let&apos;s Connect</h2>
 
               <div className="space-y-6">
                 <p className="text-lg sm:text-xl text-muted-foreground leading-relaxed">
                   Passionate about solving infrastructure challenges through data and technology at SASA Engineering.
-                  Let's discuss smart city initiatives, engineering optimization, or innovative construction solutions.
+                  Let&apos;s discuss smart city initiatives, engineering optimization, or innovative construction solutions.
                 </p>
 
                 <div className="space-y-4">
@@ -359,7 +359,7 @@ export default function Home() {
           <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6 sm:gap-8">
             <div className="space-y-2">
               <div className="text-sm text-muted-foreground">© 2025 Abhijit Ramesh. All rights reserved.</div>
-              <div className="text-xs text-muted-foreground">Building tomorrow's smart infrastructure through innovative engineering and strategic consulting at SASA.</div>
+              <div className="text-xs text-muted-foreground">Building tomorrow&apos;s smart infrastructure through innovative engineering and strategic consulting at SASA.</div>
             </div>
 
             <div className="flex items-center gap-4">
